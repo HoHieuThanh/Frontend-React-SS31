@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Học React",
+      "image": "https://images.viblo.asia/47176966-53fa-4a7a-a1cd-1a8515d1fdbb.PNG",
+      "date": "20/03/2024",
+      "status": true,
+      "conten": "géyuhfbgsyfbghsfhus"
+    },
+    {
+      "id": 2,
+      "title": "Chơihh",
+      "image": "http",
+      "content": "vfsvdsv",
+      "date": "18/9/2025",
+      "status": true
+    },
+    {
+      "title": "vdv",
+      "image": "gedf",
+      "content": "gè",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 4
+    }
+  ]
+}
